@@ -2,13 +2,7 @@ from pydantic import BaseModel,EmailStr
 
 
 class EmailRequest(BaseModel):
-    recipiet: EmailStr
+    recipient: EmailStr
     subject: str
     body: str
-    
-
-
-
-
-
 
